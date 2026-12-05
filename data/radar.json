@@ -1,0 +1,295 @@
+{
+  "generatedAt": "2026-12-05T08:30:34.836Z",
+  "live": true,
+  "errors": [],
+  "driftSnapshotAt": "2026-12-05T08:30:43.430Z",
+  "driftMarketsTotal": 86,
+  "markets": [
+    {
+      "coin": "solana",
+      "symbol": "SOL",
+      "price": 57.42,
+      "change24hPct": -13.19879,
+      "contracts": 21,
+      "avgFundingRate": -0.004369289187104962,
+      "minFundingRate": -0.0202759314886642,
+      "maxFundingRate": 0.01,
+      "basisPct": 0.5921281783350685,
+      "openInterestUsd": 3068359381.6800003,
+      "drift": {
+        "name": "SOL-PERP",
+        "oraclePrice": 83.94523,
+        "fundingRate": -0.000012101912098994532,
+        "fundingPeriodSeconds": 3600,
+        "longOi": 375120.91,
+        "shortOi": 396209.67,
+        "longShortRatio": 0.9467737372487652,
+        "volume24hUsd": 45133271.649583,
+        "oracleUpdatedAt": "2026-04-01T18:31:47.000Z",
+        "freshness": {
+          "market": "SOL-PERP",
+          "driftOraclePrice": 83.94523,
+          "referencePrice": 57.42,
+          "diffPct": 46.2,
+          "oracleUpdatedAt": "2026-04-01T18:31:47.000Z",
+          "ageHours": 5942,
+          "verdict": "stale"
+        }
+      },
+      "risk": {
+        "score": 95.2,
+        "band": "Extreme",
+        "components": {
+          "funding": 100,
+          "basis": 100,
+          "volatility": 88,
+          "imbalance": null
+        },
+        "drivers": [
+          "funding 100/100",
+          "volatility 88/100"
+        ],
+        "coverage": 75,
+        "suggestedMaxLeverage": 3
+      },
+      "topContracts": [
+        {
+          "exchange": "HTX Futures",
+          "symbol": "SOL-USDT",
+          "fundingRate": -0.0202759314886642,
+          "price": 57.75
+        },
+        {
+          "exchange": "EVEDEX",
+          "symbol": "SOL-USD",
+          "fundingRate": -0.019256000000000002,
+          "price": 57.9
+        },
+        {
+          "exchange": "XT.COM (Derivatives)",
+          "symbol": "SOL_USDT",
+          "fundingRate": -0.0183,
+          "price": 57.77
+        }
+      ]
+    },
+    {
+      "coin": "bitcoin",
+      "symbol": "BTC",
+      "price": 44842,
+      "change24hPct": -10.55157,
+      "contracts": 56,
+      "avgFundingRate": -0.0013821782077845994,
+      "minFundingRate": -0.086351,
+      "maxFundingRate": 0.12556399999999998,
+      "basisPct": 0.23667543820524817,
+      "openInterestUsd": 32156867652.88,
+      "drift": {
+        "name": "BTC-PERP",
+        "oraclePrice": 68118.628437,
+        "fundingRate": -0.000008125957230224874,
+        "fundingPeriodSeconds": 3600,
+        "longOi": 249.9787,
+        "shortOi": 262.8788,
+        "longShortRatio": 0.9509275757497371,
+        "volume24hUsd": 17914568.075677,
+        "oracleUpdatedAt": "2026-04-01T18:31:47.000Z",
+        "freshness": {
+          "market": "BTC-PERP",
+          "driftOraclePrice": 68118.628437,
+          "referencePrice": 44842,
+          "diffPct": 51.91,
+          "oracleUpdatedAt": "2026-04-01T18:31:47.000Z",
+          "ageHours": 5942,
+          "verdict": "stale"
+        }
+      },
+      "risk": {
+        "score": 65.2,
+        "band": "High",
+        "components": {
+          "funding": 69,
+          "basis": 47,
+          "volatility": 70,
+          "imbalance": null
+        },
+        "drivers": [
+          "volatility 70/100",
+          "funding 69/100"
+        ],
+        "coverage": 75,
+        "suggestedMaxLeverage": 5
+      },
+      "topContracts": [
+        {
+          "exchange": "Bitfinex (Futures)",
+          "symbol": "BTCF0:USTF0",
+          "fundingRate": 0.12556399999999998,
+          "price": 45120.92
+        },
+        {
+          "exchange": "Deribit",
+          "symbol": "BTC-PERPETUAL",
+          "fundingRate": -0.086351,
+          "price": 44863.1
+        },
+        {
+          "exchange": "Phemex (Futures)",
+          "symbol": "BTC-PERPUSDT",
+          "fundingRate": -0.047818,
+          "price": 44946.23
+        }
+      ]
+    },
+    {
+      "coin": "ethereum",
+      "symbol": "ETH",
+      "price": 1404.18,
+      "change24hPct": -8.55523,
+      "contracts": 46,
+      "avgFundingRate": 0.00022318187134735113,
+      "minFundingRate": -0.029426,
+      "maxFundingRate": 0.0172,
+      "basisPct": 0.38812687832044646,
+      "openInterestUsd": 19418693153.07,
+      "drift": {
+        "name": "ETH-PERP",
+        "oraclePrice": 2128.411215,
+        "fundingRate": -0.000013644729977707055,
+        "fundingPeriodSeconds": 3600,
+        "longOi": 3837.547,
+        "shortOi": 3902.365,
+        "longShortRatio": 0.9833900724304365,
+        "volume24hUsd": 7663206.834795,
+        "oracleUpdatedAt": "2026-04-01T18:31:32.000Z",
+        "freshness": {
+          "market": "ETH-PERP",
+          "driftOraclePrice": 2128.411215,
+          "referencePrice": 1404.18,
+          "diffPct": 51.58,
+          "oracleUpdatedAt": "2026-04-01T18:31:32.000Z",
+          "ageHours": 5942,
+          "verdict": "stale"
+        }
+      },
+      "risk": {
+        "score": 42.8,
+        "band": "Watch",
+        "components": {
+          "funding": 11,
+          "basis": 78,
+          "volatility": 57,
+          "imbalance": null
+        },
+        "drivers": [
+          "volatility 57/100",
+          "basis 78/100"
+        ],
+        "coverage": 75,
+        "suggestedMaxLeverage": 10
+      },
+      "topContracts": [
+        {
+          "exchange": "Phemex (Futures)",
+          "symbol": "ETH-PERPUSDT",
+          "fundingRate": -0.029426,
+          "price": 1409.63
+        },
+        {
+          "exchange": "Deribit",
+          "symbol": "ETH-PERPETUAL",
+          "fundingRate": -0.0274,
+          "price": 1408.01
+        },
+        {
+          "exchange": "XT.COM (Derivatives)",
+          "symbol": "ETH_USDT",
+          "fundingRate": 0.0172,
+          "price": 1409.2
+        }
+      ]
+    }
+  ],
+  "extremes": [
+    {
+      "exchange": "OrangeX Futures",
+      "symbol": "ANT-USDT-PERPETUAL",
+      "fundingRate": -0.19519999999999998,
+      "dailyPct": -58.55999999999999,
+      "price": 127.04,
+      "change24hPct": 8.625843368349129
+    },
+    {
+      "exchange": "Bitfinex (Futures)",
+      "symbol": "BTCF0:USTF0",
+      "fundingRate": 0.12556399999999998,
+      "dailyPct": 37.66919999999999,
+      "price": 45120.92,
+      "change24hPct": -10.811613133052306
+    },
+    {
+      "exchange": "Gate (Futures)",
+      "symbol": "BTW_USDT",
+      "fundingRate": -0.11053,
+      "dailyPct": -33.159,
+      "price": 2.82,
+      "change24hPct": 18.6902574669103
+    },
+    {
+      "exchange": "Binance (Futures)",
+      "symbol": "1000PEPEUSDT",
+      "fundingRate": -0.08752299999999999,
+      "dailyPct": -26.256899999999995,
+      "price": 0,
+      "change24hPct": -12.023469514466663
+    },
+    {
+      "exchange": "Deribit",
+      "symbol": "BTC-PERPETUAL",
+      "fundingRate": -0.086351,
+      "dailyPct": -25.905299999999997,
+      "price": 44863.1,
+      "change24hPct": -12.73989542458204
+    },
+    {
+      "exchange": "OrangeX Futures",
+      "symbol": "SOXS-USDT-PERPETUAL",
+      "fundingRate": 0.0756,
+      "dailyPct": 22.68,
+      "price": 46.49,
+      "change24hPct": 3.744149765990639
+    },
+    {
+      "exchange": "OrangeX Futures",
+      "symbol": "SOXL-USDT-PERPETUAL",
+      "fundingRate": 0.0729,
+      "dailyPct": 21.87,
+      "price": 38.26,
+      "change24hPct": -5.173267326732664
+    },
+    {
+      "exchange": "OrangeX Futures",
+      "symbol": "WLD-USDT-PERPETUAL",
+      "fundingRate": -0.0503,
+      "dailyPct": -15.089999999999998,
+      "price": 0.19,
+      "change24hPct": -14.216120460584584
+    },
+    {
+      "exchange": "Aster (Futures)",
+      "symbol": "ASTER-USDT",
+      "fundingRate": 0.048929,
+      "dailyPct": 14.6787,
+      "price": 0.36,
+      "change24hPct": -9.591115598182732
+    },
+    {
+      "exchange": "Deepcoin (Derivatives)",
+      "symbol": "1000PEPEUSDT",
+      "fundingRate": 0.0481,
+      "dailyPct": 14.429999999999998,
+      "price": 0,
+      "change24hPct": -12.131178058390987
+    }
+  ]
+}
