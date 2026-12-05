@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "startingBalance": 10000,
+  "balance": 8500,
+  "positions": [
+    {
+      "id": "Pmxa5ajjw1",
+      "symbol": "BTC",
+      "side": "short",
+      "leverage": 3,
+      "notionalUsd": 3000,
+      "marginUsd": 1000,
+      "entryPrice": 44971,
+      "liquidationPrice": 59511.62333333,
+      "maintenanceMarginRate": 0.01,
+      "openedAt": "2026-12-05T08:22:58.940Z",
+      "fundingPaidUsd": 0
+    },
+    {
+      "id": "Pmxa5l83a2",
+      "symbol": "SOL",
+      "side": "short",
+      "leverage": 3,
+      "notionalUsd": 1500,
+      "marginUsd": 500,
+      "entryPrice": 57.43,
+      "liquidationPrice": 75.99903333,
+      "maintenanceMarginRate": 0.01,
+      "openedAt": "2026-12-05T08:31:17.302Z",
+      "fundingPaidUsd": 0
+    }
+  ],
+  "trades": [
+    {
+      "id": "Pmxa5aipg0",
+      "symbol": "SOL",
+      "side": "long",
+      "leverage": 5,
+      "notionalUsd": 2000,
+      "marginUsd": 400,
+      "entryPrice": 57.79,
+      "liquidationPrice": 46.8099,
+      "maintenanceMarginRate": 0.01,
+      "openedAt": "2026-12-05T08:22:57.844Z",
+      "exitPrice": 57.79,
+      "closedAt": "2026-12-05T08:23:21.785Z",
+      "realisedPnlUsd": 0,
+      "roePct": 0,
+      "wasLiquidated": false
+    }
+  ],
+  "createdAt": "2026-12-05T08:22:57.003Z"
+}
