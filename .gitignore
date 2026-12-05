@@ -1,0 +1,4 @@
+node_modules/
+.dev/
+.drift_snapshot.json
+.DS_Store
