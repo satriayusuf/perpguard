@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PerpGuard — Solana Perps Liquidation-Risk Radar</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:24px;line-height:1.5}
+  h1{font-size:26px;margin:0 0 4px} h2{font-size:19px;margin-top:32px;border-bottom:1px solid #30363d;padding-bottom:6px}
+  p.muted{color:#8b949e} .warn{color:#f0883e} .stale{color:#f0883e;font-weight:600} .fresh{color:#3fb950;font-weight:600}
+  .badge{font-size:12px;padding:2px 8px;border-radius:10px;font-weight:700}
+  .badge.live{background:#238636;color:#fff} .badge.sample{background:#9e6a03;color:#fff}
+  table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+  th,td{border:1px solid #30363d;padding:7px 10px;text-align:left}
+  th{background:#161b22} tr:nth-child(even){background:#161b22}
+  .pill{padding:2px 9px;border-radius:12px;font-weight:700;font-size:13px}
+  .pill.calm{background:#238636;color:#fff}.pill.watch{background:#9e6a03;color:#fff}
+  .pill.high{background:#da3633;color:#fff}.pill.extreme{background:#82071e;color:#fff}
+  code{background:#161b22;padding:1px 5px;border-radius:4px}
+  footer{margin-top:36px;color:#8b949e;font-size:13px}
+</style></head><body>
+<h1>🛡 PerpGuard — Solana Perps Liquidation-Risk Radar</h1>
+<p class="muted">Generated 2026-12-05T08:30:34.836Z <span class="badge live">● LIVE</span> · Drift snapshot: 2026-12-05T08:30:43.430Z (86 markets decoded on-chain)</p>
+
+<section><h2>Risk radar — BTC / SOL / ETH perps</h2>
+<p class="muted">Score 0–100 from funding (30%), basis (15%), volatility (30%), long/short imbalance (25%). Higher = closer to a liquidation cascade. Suggested max leverage follows the score.</p>
+<table><thead><tr><th>Coin</th><th>Price</th><th>24h</th><th>Avg funding</th><th>Basis</th><th>Open interest</th><th>Risk score</th><th>Max lev</th><th>Drift oracle / funding</th></tr></thead>
+<tbody><tr>
+      <td><strong>SOL</strong></td>
+      <td>$57.42</td>
+      <td>-13.20%</td>
+      <td>-0.4369%</td>
+      <td>+0.59%</td>
+      <td>$3,068,359,382</td>
+      <td><span class="pill extreme">95.2 · Extreme</span></td>
+      <td>≤ 3x</td>
+      <td>$83.95 · <span class="stale">snapshot 2026-04-01 — STALE</span></td>
+    </tr>
+<tr>
+      <td><strong>BTC</strong></td>
+      <td>$44,842.00</td>
+      <td>-10.55%</td>
+      <td>-0.1382%</td>
+      <td>+0.24%</td>
+      <td>$32,156,867,653</td>
+      <td><span class="pill high">65.2 · High</span></td>
+      <td>≤ 5x</td>
+      <td>$68,118.63 · <span class="stale">snapshot 2026-04-01 — STALE</span></td>
+    </tr>
+<tr>
+      <td><strong>ETH</strong></td>
+      <td>$1,404.18</td>
+      <td>-8.56%</td>
+      <td>0.0223%</td>
+      <td>+0.39%</td>
+      <td>$19,418,693,153</td>
+      <td><span class="pill watch">42.8 · Watch</span></td>
+      <td>≤ 10x</td>
+      <td>$2,128.41 · <span class="stale">snapshot 2026-04-01 — STALE</span></td>
+    </tr></tbody></table></section>
+<section><h2>Funding extremes — liquidation watchlist</h2>
+<p class="muted">Most extreme funding rates across all tracked perpetual contracts (CoinGecko, live). Crowded shorts pay crowded longs here — and vice versa.</p>
+<table><thead><tr><th>Exchange</th><th>Contract</th><th>Funding / period</th><th>Cost / day</th><th>Price</th><th>24h</th></tr></thead>
+<tbody><tr>
+      <td>OrangeX Futures</td><td><strong>ANT-USDT-PERPETUAL</strong></td>
+      <td>-19.5200%</td>
+      <td>-58.6% / day</td>
+      <td>$127.04</td>
+      <td>+8.63%</td>
+    </tr>
+<tr>
+      <td>Bitfinex (Futures)</td><td><strong>BTCF0:USTF0</strong></td>
+      <td>12.5564%</td>
+      <td>+37.7% / day</td>
+      <td>$45,120.92</td>
+      <td>-10.81%</td>
+    </tr>
+<tr>
+      <td>Gate (Futures)</td><td><strong>BTW_USDT</strong></td>
+      <td>-11.0530%</td>
+      <td>-33.2% / day</td>
+      <td>$2.82</td>
+      <td>+18.69%</td>
+    </tr>
+<tr>
+      <td>Binance (Futures)</td><td><strong>1000PEPEUSDT</strong></td>
+      <td>-8.7523%</td>
+      <td>-26.3% / day</td>
+      <td>$0.00</td>
+      <td>-12.02%</td>
+    </tr>
+<tr>
+      <td>Deribit</td><td><strong>BTC-PERPETUAL</strong></td>
+      <td>-8.6351%</td>
+      <td>-25.9% / day</td>
+      <td>$44,863.10</td>
+      <td>-12.74%</td>
+    </tr>
+<tr>
+      <td>OrangeX Futures</td><td><strong>SOXS-USDT-PERPETUAL</strong></td>
+      <td>7.5600%</td>
+      <td>+22.7% / day</td>
+      <td>$46.49</td>
+      <td>+3.74%</td>
+    </tr>
+<tr>
+      <td>OrangeX Futures</td><td><strong>SOXL-USDT-PERPETUAL</strong></td>
+      <td>7.2900%</td>
+      <td>+21.9% / day</td>
+      <td>$38.26</td>
+      <td>-5.17%</td>
+    </tr>
+<tr>
+      <td>OrangeX Futures</td><td><strong>WLD-USDT-PERPETUAL</strong></td>
+      <td>-5.0300%</td>
+      <td>-15.1% / day</td>
+      <td>$0.19</td>
+      <td>-14.22%</td>
+    </tr>
+<tr>
+      <td>Aster (Futures)</td><td><strong>ASTER-USDT</strong></td>
+      <td>4.8929%</td>
+      <td>+14.7% / day</td>
+      <td>$0.36</td>
+      <td>-9.59%</td>
+    </tr>
+<tr>
+      <td>Deepcoin (Derivatives)</td><td><strong>1000PEPEUSDT</strong></td>
+      <td>4.8100%</td>
+      <td>+14.4% / day</td>
+      <td>$0.00</td>
+      <td>-12.13%</td>
+    </tr></tbody></table></section>
+<section><h2>Drift Protocol — on-chain snapshot</h2>
+<p class="muted">Decoded directly from Drift PerpMarket accounts via Solana RPC (1216-byte layout, validated against CoinGecko history). Public RPCs reachable from this build environment serve a frozen 2026-04-01 snapshot — the freshness column says so honestly. Point DRIFT_RPC_URL at a live RPC for fresh accounts.</p>
+<table><thead><tr><th>Market</th><th>Oracle</th><th>Funding / h</th><th>Long / Short OI</th><th>L/S ratio</th><th>24h volume</th><th>Oracle as of</th><th>Freshness</th></tr></thead>
+<tbody><tr>
+        <td><strong>SOL-PERP</strong></td>
+        <td>$83.95</td>
+        <td>-0.0012%</td>
+        <td>375,121 / 396,210</td>
+        <td>0.95</td>
+        <td>$45,133,272</td>
+        <td>2026-04-01</td>
+        <td><span class="stale">STALE (+46.20% vs spot)</span></td>
+      </tr>
+<tr>
+        <td><strong>BTC-PERP</strong></td>
+        <td>$68,118.63</td>
+        <td>-0.0008%</td>
+        <td>250 / 263</td>
+        <td>0.95</td>
+        <td>$17,914,568</td>
+        <td>2026-04-01</td>
+        <td><span class="stale">STALE (+51.91% vs spot)</span></td>
+      </tr>
+<tr>
+        <td><strong>ETH-PERP</strong></td>
+        <td>$2,128.41</td>
+        <td>-0.0014%</td>
+        <td>3,838 / 3,902</td>
+        <td>0.98</td>
+        <td>$7,663,207</td>
+        <td>2026-04-01</td>
+        <td><span class="stale">STALE (+51.58% vs spot)</span></td>
+      </tr></tbody></table></section>
+<section>
+      <h2>Paper portfolio — virtual $10,000</h2>
+      <p>Equity <strong>$10,008.87</strong> · balance $8,500.00 · locked margin $1,500.00 · unrealised $8.87 · realised $0.00 · total return +0.09% · closed trades 1 (0 wins)</p>
+      <table><thead><tr><th>ID</th><th>Symbol</th><th>Side</th><th>Lev</th><th>Notional</th><th>Entry</th><th>Mark</th><th>Liq. price</th><th>Net PnL</th></tr></thead><tbody><tr>
+        <td>Pmxa5ajjw1</td><td><strong>BTC</strong></td><td>short</td>
+        <td>3x</td><td>$3,000</td><td>$44,971.00</td>
+        <td>$44,842.00</td>
+        <td>$59,511.62</td>
+        <td>$8.61</td>
+      </tr>
+<tr>
+        <td>Pmxa5l83a2</td><td><strong>SOL</strong></td><td>short</td>
+        <td>3x</td><td>$1,500</td><td>$57.43</td>
+        <td>$57.42</td>
+        <td>$76.00</td>
+        <td>$0.26</td>
+      </tr></tbody></table>
+    </section>
+<section>
+      <h2>Backtest — solana (90 days, daily closes)</h2>
+      <p>Strategies trade at the daily close; liquidation checked on closes only (no intraday wicks in free history — see README).</p>
+      <table><thead><tr><th>Strategy</th><th>Lev</th><th>Final equity</th><th>Return</th><th>Max DD</th><th>Sharpe</th><th>Trades</th><th>Win rate</th><th>Liqs</th></tr></thead><tbody><tr>
+        <td><strong>trend-short</strong></td><td>1x</td>
+        <td>$15,188.66</td>
+        <td>+51.89%</td>
+        <td>+4.87%</td>
+        <td>4.69</td>
+        <td>4</td>
+        <td>+50.0%</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><strong>trend</strong></td><td>1x</td>
+        <td>$9,316.85</td>
+        <td>-6.83%</td>
+        <td>+7.27%</td>
+        <td>-2.78</td>
+        <td>2</td>
+        <td>+0.0%</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><strong>mean-revert</strong></td><td>1x</td>
+        <td>$5,526.80</td>
+        <td>-44.73%</td>
+        <td>+45.60%</td>
+        <td>-4.94</td>
+        <td>2</td>
+        <td>+0.0%</td>
+        <td>0</td>
+      </tr>
+<tr>
+        <td><strong>hold</strong></td><td>1x</td>
+        <td>$4,737.03</td>
+        <td>-52.63%</td>
+        <td>+52.85%</td>
+        <td>-6.08</td>
+        <td>1</td>
+        <td>+0.0%</td>
+        <td>0</td>
+      </tr></tbody></table>
+    </section>
+<footer>PerpGuard 0.1.0 — paper trading only. Not financial advice. Data: CoinGecko public API (live), Drift Protocol on-chain accounts (snapshot), Solana RPC. Built for the Solana Perps &amp; Prediction Markets Hackathon, Dec 2026.</footer>
+</body></html>
